@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/ekle_ürün" android:title="Ürün Ekle" ></item>
+    <item android:id="@+id/sil_ürün" android:title="Ürün Sil" ></item>
+    <item android:id="@+id/güncelle_ürün" android:title="Stok Güncelle" ></item>
+</menu>

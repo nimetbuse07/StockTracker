@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125085892723",
+    "project_id": "stocktracker-55e68",
+    "storage_bucket": "stocktracker-55e68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125085892723:android:eb16a4ff82767d906a2a06",
+        "android_client_info": {
+          "package_name": "com.nimetatila.stocktracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWKGiqOhdEY1QPfQfYRcpVJifodPCB034"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
